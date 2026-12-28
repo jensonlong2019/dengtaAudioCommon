@@ -277,6 +277,25 @@
           "endOffsetSeconds": 2.769605
         }
       ]
+    },
+    {
+      "id": "sa-14b0230fc926",
+      "mediaType": "audio",
+      "name": "趣学化学AI课",
+      "filePath": "audio/sa-14b0230fc926/audio.wav",
+      "contentType": "audio/wav",
+      "sizeBytes": 51264,
+      "durationSeconds": 3.1,
+      "sha256": "232c84cd82aad0c06a0980260e6edb3d363123d02e52d73c722a61a98985409f",
+      "sourceText": "趣学化学AI课",
+      "scriptText": "Fun Chemistry AI",
+      "subtitleSegments": [
+        {
+          "text": "Fun Chemistry AI",
+          "startOffsetSeconds": 0.072674,
+          "endOffsetSeconds": 3.374884
+        }
+      ]
     }
   ]
 }
